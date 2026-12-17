@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Canteen Express</title>
+  <meta name="description" content="Order food from the campus canteen, even offline">
+  <meta name="theme-color" content="#e65100">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>🍽️ Campus Canteen</h1>
+    <span id="net-status" class="badge">Online</span>
+    <button id="install-btn" class="small" hidden>Install App</button>
+  </header>
+
+  <nav>
+    <button data-tab="menu" class="active">Menu</button>
+    <button data-tab="cart">Cart (<span id="cart-count">0</span>)</button>
+    <button data-tab="orders">My Orders</button>
+  </nav>
+
+  <main>
+    <section id="tab-menu" class="tab active">
+      <div id="menu-list"></div>
+    </section>
+
+    <section id="tab-cart" class="tab">
+      <ul id="cart-list" class="list"></ul>
+      <p class="total">Total: <strong id="cart-total">$0.00</strong></p>
+      <button id="place-order" class="primary" disabled>Place Order</button>
+    </section>
+
+    <section id="tab-orders" class="tab">
+      <ul id="order-list" class="list"></ul>
+    </section>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

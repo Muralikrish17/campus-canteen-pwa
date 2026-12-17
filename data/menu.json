@@ -1,0 +1,8 @@
+[
+  { "id": "m1", "name": "Veg Biryani", "category": "Rice", "price": 60, "description": "Basmati rice with mixed vegetables", "emoji": "🍚", "available": true },
+  { "id": "m2", "name": "Chicken Fried Rice", "category": "Rice", "price": 80, "description": "Wok-tossed rice with chicken", "emoji": "🍳", "available": true },
+  { "id": "m3", "name": "Veg Sandwich", "category": "Snacks", "price": 35, "description": "Grilled with cheese and veggies", "emoji": "🥪", "available": true },
+  { "id": "m4", "name": "Samosa (2 pcs)", "category": "Snacks", "price": 20, "description": "Crispy potato filling", "emoji": "🥟", "available": false },
+  { "id": "m5", "name": "Masala Chai", "category": "Beverages", "price": 15, "description": "Hot spiced tea", "emoji": "☕", "available": true },
+  { "id": "m6", "name": "Fresh Lime Soda", "category": "Beverages", "price": 25, "description": "Sweet or salted", "emoji": "🥤", "available": true }
+]
